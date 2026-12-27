@@ -1,0 +1,12 @@
+name: BoxPlugin
+version: '1.0'
+main: fr.box.BoxPlugin
+api-version: '1.21'
+commands:
+  box:
+    description: Gestion des box
+    usage: "/box give <joueur> <hunter|fermier> [quantite] ou /box reload"
+    permission: box.admin
+permissions:
+  box.admin:
+    default: op
